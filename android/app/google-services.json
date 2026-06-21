@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "741332702717",
+    "project_id": "remedijujun",
+    "storage_bucket": "remedijujun.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741332702717:android:1e1cd40f965d68efb57594",
+        "android_client_info": {
+          "package_name": "com.example.remedi_pab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGyL0S3pKBfWb70_rbapTNE6KOiG1UTrI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
